@@ -1,6 +1,6 @@
 {
   "name": "KEITH-MD",
-  "description": "This is a simple whatsapp bot built with nodejs to make your WhatsApp enjoyable",
+  "description": "This is a simple whatsapp",
   "keywords": [
     "bot",
     "whatsapp",
@@ -14,13 +14,13 @@
     "baileys-md",
     "md-bot"
   ],
-  "website": "https://github.com/Keithkeizzah/KEITH-MD#readme",
-  "repository": "https://github.com/Keithkeizzah/KEITH-MD.git",
-  "logo": "https://i.imgur.com/dAtHp2k.jpeg",
+  "website": "https://github.com/Blaq-boy101/KEITH-MD#readme",
+  "repository": "https://github.com/Blaq-boy101/KEITH-MD.git",
+  "logo": "https://files.catbox.moe/jhh8c7.png",
   "success_url": "/",
   "env": {
     "OWNER_NUMBER": {
-      "description": "Put any phone numbers you want to be bot owner without + or spaces \",\" Ex: 254748387615, 254796299159",
+      "description": "Put owner number without + or spaces \",\" Ex:  263783546271",
       "required": false
     },
     "SESSION": {
